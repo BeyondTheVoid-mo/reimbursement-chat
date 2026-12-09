@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>随手报｜聊天式轻量报销，老板付费，员工随手传</title>
+  <meta name="description" content="员工在飞书、企微里随手发一张发票或付款截图，自动登记报销。防员工遗忘、免财务追票、无票截图也能入账。">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top"><span class="brand-mark">报</span>随手报</a>
+      <nav class="nav-links" aria-label="页面导航">
+        <a href="#features">三个卖点</a>
+        <a href="#demo">聊天演示</a>
+        <a href="#compare">对比</a>
+        <a href="#pricing">定价</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 首屏 -->
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <p class="eyebrow">聊天式轻量报销 · 老板付费，员工随手传</p>
+        <h1>员工在聊天里发一张图，<br>报销就登记好了</h1>
+        <p class="lead">发票、付款截图、订单截图，直接发到飞书或企微的报销机器人。AI 自动识别金额、凭证类型和状态，只有拿不准的地方才问一句。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#pricing">免费试用 30 天</a>
+          <a class="btn btn-ghost" href="#demo">看看聊天里怎么用</a>
+        </div>
+        <ul class="hero-points">
+          <li>员工不用填表</li>
+          <li>财务只看一个待办列表</li>
+          <li>老板只看一个汇总数字</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 三个卖点 -->
+    <section class="section" id="features">
+      <div class="wrap">
+        <h2 class="section-title">为国内小团队的报销痛点而做</h2>
+        <div class="cards">
+          <article class="card">
+            <span class="card-num">01</span>
+            <h3>防员工遗忘</h3>
+            <p>国内员工多用微信、支付宝个人垫付，系统事先不知道有这笔支出。把凭证发到聊天里就算登记，不用打开报销系统填单。</p>
+          </article>
+          <article class="card">
+            <span class="card-num">02</span>
+            <h3>免财务追票</h3>
+            <p>付款了、发票还没开出来，单独记成「开票中」。到了预计到票日期，系统主动在聊天里提醒员工去追票，财务不用天天催。</p>
+          </article>
+          <article class="card">
+            <span class="card-num">03</span>
+            <h3>无票截图也能入账</h3>
+            <p>只有淘宝、拼多多或线下付款截图时，先按「无发票截图」登记入账，之后补到发票再更新。税前扣除资质单独标记，截图不会被误当成正式发票。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 聊天演示 -->
+    <section class="section section-alt" id="demo">
+      <div class="wrap demo-grid">
+        <div class="demo-copy">
+          <h2 class="section-title">在飞书、企微里，随手传</h2>
+          <ol class="steps">
+            <li><strong>员工发图</strong><span>付款截图或发票，直接发给机器人，可附一句说明。</span></li>
+            <li><strong>AI 识别</strong><span>自动填好金额、凭证类型、状态、项目或科目。</span></li>
+            <li><strong>只问不确定的</strong><span>拿不准的字段标出来，员工点一下选择。</span></li>
+            <li><strong>到票提醒</strong><span>开票中的报销，到时间提醒员工补发票。</span></li>
+          </ol>
+        </div>
+
+        <div class="phone" aria-label="模拟聊天上传报销的演示">
+          <div class="phone-head">
+            <span class="phone-avatar">报</span>
+            <div>
+              <div class="phone-title">报销助手</div>
+              <div class="phone-sub">飞书 · 机器人</div>
+            </div>
+          </div>
+          <div class="chat" id="chat">
+            <div class="msg me">
+              <div class="bubble">
+                <div class="shot">
+                  <div class="shot-row"><span>支付成功</span><b>¥49.00</b></div>
+                  <div class="shot-row muted"><span>收款方</span><span>某软件服务商</span></div>
+                  <div class="shot-row muted"><span>支付时间</span><span>12-03 14:20</span></div>
+                </div>
+                <p class="caption">视频工具的会员费，发票说下周开</p>
+              </div>
+            </div>
+            <div class="msg bot">
+              <span class="bot-avatar">报</span>
+              <div class="bubble">
+                <p class="bot-title">已登记</p>
+                <dl class="kv">
+                  <div><dt>报销金额</dt><dd>49.00 元</dd></div>
+                  <div><dt>凭证类型</dt><dd>无发票截图</dd></div>
+                  <div><dt>状态</dt><dd><span class="tag tag-warn">开票中</span></dd></div>
+                  <div><dt>项目/科目</dt><dd>软件服务</dd></div>
+                  <div><dt>税前扣除资质</dt><dd>截图凭证</dd></div>
+                </dl>
+                <div class="ask">
+                  <p>这笔是谁垫付的？</p>
+                  <div class="choices"><button type="button" class="choice">我自己</button><button type="button" class="choice">公司</button></div>
+                </div>
+              </div>
+            </div>
+            <div class="msg bot">
+              <span class="bot-avatar">报</span>
+              <div class="bubble remind">
+                <p>提醒：12 月 3 日付款的 49 元，预计今天到票，还没收到发票。收到后直接发给我就行。</p>
+              </div>
+            </div>
+          </div>
+          <div class="phone-input"><span>发送发票或付款截图…</span><button type="button" class="send" aria-label="发送">＋</button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 对比 -->
+    <section class="section" id="compare">
+      <div class="wrap">
+        <h2 class="section-title">和重型费控比，轻在哪里</h2>
+        <div class="table-scroll">
+          <table class="compare">
+            <thead>
+              <tr><th>对比项</th><th class="hl">随手报 · 聊天式轻量报销</th><th>重型费控系统</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>员工入口</td><td class="hl">飞书、企微聊天里直接发图</td><td>进入费控系统填报销单</td></tr>
+              <tr><td>登记方式</td><td class="hl">AI 自动识别，只确认不确定的字段</td><td>多个字段逐项填写</td></tr>
+              <tr><td>开票中跟踪</td><td class="hl">聊天里登记为开票中，主动提醒员工追票</td><td>有待开发票台账，主要在后台操作</td></tr>
+              <tr><td>财务每天看什么</td><td class="hl">一个待办列表</td><td>多个模块和报表</td></tr>
+              <tr><td>适合的团队</td><td class="hl">小团队，老板付费、员工使用</td><td>有专职财务的中大型企业</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note">对比按使用方式归纳，不针对某一家产品。</p>
+      </div>
+    </section>
+
+    <!-- 定价 -->
+    <section class="section section-alt" id="pricing">
+      <div class="wrap">
+        <h2 class="section-title">定价示意</h2>
+        <p class="section-sub">以下为示意方案，最终价格以正式公布为准。</p>
+        <div class="plans">
+          <article class="plan">
+            <h3>免费试用</h3>
+            <p class="price">免费 <small>30 天</small></p>
+            <ul>
+              <li>全功能开放</li>
+              <li>不限人数</li>
+              <li>到期后数据保留，停止新增</li>
+            </ul>
+          </article>
+          <article class="plan plan-featured">
+            <h3>基础版</h3>
+            <p class="price">¥15 <small>/ 员工 / 月</small></p>
+            <p class="plan-alt">10 人以内打包价 ¥120 / 月</p>
+            <ul>
+              <li>聊天传票</li>
+              <li>自动识别入账</li>
+              <li>开票中状态跟踪</li>
+              <li>无票截图入账</li>
+              <li>基础审批流</li>
+            </ul>
+          </article>
+          <article class="plan">
+            <h3>专业版</h3>
+            <p class="price">¥30 <small>/ 员工 / 月</small></p>
+            <ul>
+              <li>基础版全部功能</li>
+              <li>项目/科目自动归类</li>
+              <li>税前扣除资质标记</li>
+              <li>多级审批、数据导出</li>
+              <li>优先支持</li>
+            </ul>
+          </article>
+          <article class="plan">
+            <h3>企业版</h3>
+            <p class="price">面议</p>
+            <ul>
+              <li>专业版全部功能</li>
+              <li>私有化部署选项</li>
+              <li>专属客服</li>
+              <li>自定义字段</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <div>
+        <div class="brand"><span class="brand-mark">报</span>随手报</div>
+        <p>聊天式轻量报销 · 老板付费，员工随手传</p>
+      </div>
+      <p class="footer-note">页面中的聊天内容为演示示意。</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
